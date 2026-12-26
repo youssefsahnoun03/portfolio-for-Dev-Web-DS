@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Quiz Programmation Web I - Youssef Sahnoun</title>
+    <link rel="stylesheet" href="../css/styles.css?v=course-basics-20261226">
+</head>
+<body>
+    <header>
+        <h1>Quiz de Programmation Web I</h1>
+        <p>Testez vos connaissances des quatre chapitres du cours</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">Accueil</a></li>
+            <li><a href="parcours.html">Parcours</a></li>
+            <li><a href="competences.html">Compétences</a></li>
+            <li><a href="certifications.html">Certifications</a></li>
+            <li><a href="stages.html">Stages</a></li>
+            <li><a href="evenements.html">Évènements</a></li>
+            <li><a href="matieres.html">Matières</a></li>
+            <li><a href="quiz.html" class="active">Quiz</a></li>
+            <li><a href="passions.html">Passions</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="temoignage.html">Témoignage IIT</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Quiz : les bases du Web</h2>
+            <p class="quiz-intro">Répondez aux 10 questions. Les réponses non sélectionnées comptent comme incorrectes. Votre résultat et une correction s'afficheront après validation.</p>
+
+            <form id="quiz-form">
+                <fieldset class="quiz-question">
+                    <legend>1. Quelle affirmation décrit correctement le Web ?</legend>
+                    <p class="quiz-chapitre">Chapitre 1</p>
+                    <label><input type="radio" name="q1" value="a"> Le Web et Internet sont exactement la même chose.</label>
+                    <label><input type="radio" name="q1" value="b"> Le Web est un service qui fonctionne grâce au réseau Internet.</label>
+                    <label><input type="radio" name="q1" value="c"> Le Web est un langage de programmation.</label>
+                    <p class="quiz-feedback" id="feedback-q1"></p>
+                </fieldset>
+
+                <fieldset class="quiz-question">
+                    <legend>2. Qu'est-ce qui caractérise principalement un site dynamique ?</legend>
+                    <p class="quiz-chapitre">Chapitre 1</p>
+                    <label><input type="radio" name="q2" value="a"> Son contenu peut changer selon les données ou les actions de l'utilisateur.</label>
+                    <label><input type="radio" name="q2" value="b"> Il ne contient que des images.</label>
+                    <label><input type="radio" name="q2" value="c"> Il ne peut pas être consulté avec un navigateur.</label>
+                    <p class="quiz-feedback" id="feedback-q2"></p>
+                </fieldset>
+
+                <fieldset class="quiz-question">
+                    <legend>3. Quel est le rôle principal de JavaScript dans une page Web ?</legend>
+                    <p class="quiz-chapitre">Chapitre 1</p>
+                    <label><input type="radio" name="q3" value="a"> Définir la structure du contenu.</label>
+                    <label><input type="radio" name="q3" value="b"> Mettre en forme les couleurs et les polices.</label>
+                    <label><input type="radio" name="q3" value="c"> Ajouter des comportements et de l'interactivité.</label>
+                    <p class="quiz-feedback" id="feedback-q3"></p>
+                </fieldset>
+
+                <fieldset class="quiz-question">
+                    <legend>4. Quel élément HTML contient le contenu visible principal d'une page ?</legend>
+                    <p class="quiz-chapitre">Chapitre 2</p>
+                    <label><input type="radio" name="q4" value="a"> &lt;main&gt;</label>
+                    <label><input type="radio" name="q4" value="b"> &lt;head&gt;</label>
+                    <label><input type="radio" name="q4" value="c"> &lt;title&gt;</label>
+                    <p class="quiz-feedback" id="feedback-q4"></p>
+                </fieldset>
+
+                <fieldset class="quiz-question">
+                    <legend>5. Quel attribut d'un lien indique l'adresse de destination ?</legend>
+                    <p class="quiz-chapitre">Chapitre 2</p>
+                    <label><input type="radio" name="q5" value="a"> src</label>
+                    <label><input type="radio" name="q5" value="b"> href</label>
+                    <label><input type="radio" name="q5" value="c"> alt</label>
+                    <p class="quiz-feedback" id="feedback-q5"></p>
+                </fieldset>
+
+                <fieldset class="quiz-question">
+                    <legend>6. Quel élément HTML regroupe des champs et un bouton pour envoyer des données ?</legend>
+                    <p class="quiz-chapitre">Chapitre 2</p>
+                    <label><input type="radio" name="q6" value="a"> &lt;form&gt;</label>
+                    <label><input type="radio" name="q6" value="b"> &lt;footer&gt;</label>
+                    <label><input type="radio" name="q6" value="c"> &lt;img&gt;</label>
+                    <p class="quiz-feedback" id="feedback-q6"></p>
+                </fieldset>
+
+                <fieldset class="quiz-question">
+                    <legend>7. Quel sélecteur CSS cible tous les éléments ayant la classe « carte » ?</legend>
+                    <p class="quiz-chapitre">Chapitre 3</p>
+                    <label><input type="radio" name="q7" value="a"> #carte</label>
+                    <label><input type="radio" name="q7" value="b"> carte</label>
+                    <label><input type="radio" name="q7" value="c"> .carte</label>
+                    <p class="quiz-feedback" id="feedback-q7"></p>
+                </fieldset>
+
+                <fieldset class="quiz-question">
+                    <legend>8. Quels éléments font partie du modèle de boîte CSS ?</legend>
+                    <p class="quiz-chapitre">Chapitre 3</p>
+                    <label><input type="radio" name="q8" value="a"> Contenu, padding, bordure et marge.</label>
+                    <label><input type="radio" name="q8" value="b"> HTML, CSS, JavaScript et serveur.</label>
+                    <label><input type="radio" name="q8" value="c"> En-tête, navigation, tableau et formulaire.</label>
+                    <p class="quiz-feedback" id="feedback-q8"></p>
+                </fieldset>
+
+                <fieldset class="quiz-question">
+                    <legend>9. Quel événement JavaScript se produit lorsqu'un utilisateur clique sur un bouton ?</legend>
+                    <p class="quiz-chapitre">Chapitre 4</p>
+                    <label><input type="radio" name="q9" value="a"> change</label>
+                    <label><input type="radio" name="q9" value="b"> click</label>
+                    <label><input type="radio" name="q9" value="c"> loadtext</label>
+                    <p class="quiz-feedback" id="feedback-q9"></p>
+                </fieldset>
+
+                <fieldset class="quiz-question">
+                    <legend>10. Quelle structure permet d'exécuter un bloc de code seulement si une condition est vraie ?</legend>
+                    <p class="quiz-chapitre">Chapitre 4</p>
+                    <label><input type="radio" name="q10" value="a"> if</label>
+                    <label><input type="radio" name="q10" value="b"> for</label>
+                    <label><input type="radio" name="q10" value="c"> function</label>
+                    <p class="quiz-feedback" id="feedback-q10"></p>
+                </fieldset>
+
+                <div class="quiz-actions">
+                    <button type="submit">Valider mes réponses</button>
+                    <button type="reset">Recommencer</button>
+                </div>
+            </form>
+
+            <p class="resultat quiz-result" id="quiz-result"></p>
+        </section>
+    </main>
+
+    <footer><p>&copy; 2026 - Youssef Sahnoun</p></footer>
+    <script src="../js/quiz.js?v=quiz-feedback-20261226"></script>
+</body>
+</html>

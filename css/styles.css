@@ -1,0 +1,630 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #eef3f8;
+    color: #263544;
+    line-height: 1.6;
+}
+
+header {
+    background: #082846;
+    color: #ffffff;
+    text-align: center;
+    padding: 22px 15px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header p {
+    margin: 5px 0 0;
+}
+
+nav {
+    background: #082846;
+    border-bottom: 4px solid #e89b32;
+}
+
+nav ul {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 8px 10px;
+    list-style: none;
+    text-align: center;
+}
+
+nav li {
+    display: inline-block;
+}
+
+nav a {
+    display: inline-block;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 7px 10px;
+}
+
+nav a:hover,
+nav a.active {
+    background: #e89b32;
+    color: #082846;
+}
+
+main,
+.conteneur {
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 0 15px;
+}
+
+section,
+.conteneur {
+    background: #ffffff;
+    padding: 20px;
+    border: 1px solid #d7e0e8;
+}
+
+.accueil {
+    background: none;
+    border: none;
+    padding: 0;
+}
+
+.accueil article {
+    display: inline-block;
+    width: 58%;
+    vertical-align: top;
+}
+
+.accueil aside {
+    display: inline-block;
+    width: 27%;
+    vertical-align: top;
+}
+
+article,
+aside,
+.carte {
+    background: #f8fafc;
+    border: 1px solid #dfe7ee;
+    border-left: 4px solid #123d70;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+aside {
+    text-align: center;
+}
+
+.photo-profil {
+    width: 150px;
+    max-width: 100%;
+    height: auto;
+    border: 4px solid #e89b32;
+}
+
+h2 {
+    color: #123d70;
+    border-bottom: 2px solid #e89b32;
+    padding-bottom: 6px;
+}
+
+h3 {
+    color: #123d70;
+}
+
+main.temoignage-main {
+    max-width: 1150px;
+}
+
+.temoignage-iit {
+    padding: 22px 26px;
+    border-left: 12px solid #082846;
+    background: #f3f7fd;
+}
+
+.logo-iit {
+    width: 350px;
+    max-width: 100%;
+    height: 170px;
+    margin: 0 auto 6px;
+    text-align: center;
+    background: #061b4c;
+}
+
+.logo-iit img {
+    max-width: 90%;
+    max-height: 90%;
+    padding: 8px;
+}
+
+.avis-titre {
+    margin: 0;
+    padding: 0 0 10px;
+    border: 0;
+    border-bottom: 4px solid #e89b32;
+    color: #082846;
+    font-size: 32px;
+}
+
+.avis-icone-titre {
+    display: inline-block;
+    background: #ffb000;
+    font-size: 22px;
+    padding: 3px 8px;
+}
+
+.avis-separateur {
+    display: inline-block;
+    width: 4px;
+    height: 38px;
+    background: #e89b32;
+}
+
+.avis-titre + .avis-commentaire {
+    margin-top: 12px;
+}
+
+.avis-commentaire {
+    margin-right: 0;
+    margin-bottom: 0;
+    margin-left: 0;
+    padding: 8px 18px;
+    border: 1px solid #d8e3f2;
+    border-left: 12px solid #f2a900;
+    background: #edf4ff;
+}
+
+.avis-points {
+    margin: 0;
+    padding-left: 20px;
+    list-style: disc;
+}
+
+.avis-points li {
+    margin: 0;
+    padding: 4px 0;
+    color: #082846;
+    font-size: 18px;
+    line-height: 1.45;
+}
+
+.avis-auteur {
+    margin-top: 10px;
+    color: #082846;
+    text-align: right;
+}
+
+.avis-icone-auteur {
+    font-size: 40px;
+}
+
+.avis-auteur .avis-separateur {
+    height: 48px;
+}
+
+.avis-auteur p {
+    margin: 0;
+    line-height: 1.35;
+}
+
+@media (max-width: 700px) {
+    .temoignage-iit {
+        padding: 16px;
+        border-left-width: 8px;
+    }
+
+    .logo-iit {
+        width: 300px;
+        height: 145px;
+    }
+
+    .avis-titre {
+        font-size: 24px;
+    }
+
+    .avis-commentaire {
+        padding: 8px 12px;
+        border-left-width: 8px;
+    }
+
+    .avis-points li {
+        font-size: 16px;
+    }
+}
+
+a {
+    color: #1b66a5;
+}
+
+figure {
+    margin: 15px 0;
+    text-align: center;
+}
+
+figure img {
+    max-width: 100%;
+    height: auto;
+}
+
+.arrondie {
+    border: 1px solid #dfe7ee;
+}
+
+.grille {
+    background: none;
+    border: none;
+    padding: 0;
+}
+
+.grille article {
+    display: inline-block;
+    width: 44%;
+    vertical-align: top;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+}
+
+th,
+td {
+    border: 1px solid #becbd6;
+    padding: 9px;
+    text-align: left;
+}
+
+th {
+    background: #123d70;
+    color: #ffffff;
+}
+
+label {
+    display: block;
+    margin: 8px 0;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 9px;
+    border: 1px solid #aebbc7;
+    font-family: inherit;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+}
+
+fieldset {
+    margin: 12px 0;
+    padding: 12px;
+    border: 1px solid #becbd6;
+}
+
+.bouton,
+button {
+    display: inline-block;
+    background: #123d70;
+    color: #ffffff;
+    border: none;
+    padding: 10px 18px;
+    font-weight: bold;
+}
+
+.bouton:hover,
+button:hover {
+    background: #e89b32;
+    color: #082846;
+}
+
+.resultat {
+    padding: 15px;
+    margin-top: 15px;
+    border: 2px solid #123d70;
+    background: #edf5fc;
+}
+
+.quiz-intro {
+    margin-bottom: 20px;
+}
+
+.quiz-question {
+    margin: 16px 0;
+    background: #f8fafc;
+}
+
+.quiz-question legend {
+    padding: 0 6px;
+    color: #082846;
+    font-weight: bold;
+}
+
+.quiz-chapitre {
+    margin: 0;
+    color: #536577;
+    font-size: 14px;
+}
+
+.quiz-question label {
+    margin-left: 4px;
+}
+
+.quiz-question input[type="radio"] {
+    margin-right: 6px;
+}
+
+.quiz-feedback {
+    min-height: 24px;
+    margin: 8px 0 0;
+    padding: 8px 10px;
+    border-left: 4px solid transparent;
+    font-weight: bold;
+}
+
+.quiz-feedback.correct {
+    color: #176b3a;
+    border-left-color: #176b3a;
+    background: #e8f5ec;
+}
+
+.quiz-feedback.incorrect {
+    color: #a12b2b;
+    border-left-color: #a12b2b;
+    background: #fdeaea;
+}
+
+.quiz-result {
+    display: none;
+    margin: 16px 0;
+}
+
+.quiz-result.visible {
+    display: block;
+}
+
+.quiz-actions {
+    margin-top: 12px;
+}
+
+.quiz-actions button[type="reset"] {
+    background: #536577;
+    margin-left: 8px;
+}
+
+footer {
+    background: #082846;
+    color: #ffffff;
+    text-align: center;
+    padding: 12px;
+    margin-top: 25px;
+}
+
+.page-carte {
+    max-width: 1100px;
+}
+
+.competences-grille,
+.evenements-grille {
+    margin-top: 20px;
+}
+
+.competences-grille article,
+.evenements-grille article {
+    display: inline-block;
+    width: 44%;
+    padding: 20px;
+    vertical-align: top;
+}
+
+.competences-grille h3,
+.evenements-grille h3 {
+    margin-top: 0;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #dfe7ee;
+}
+
+.competences-grille ul {
+    margin: 12px 0 0;
+    padding-left: 20px;
+}
+
+.competences-grille li {
+    margin: 7px 0;
+}
+
+.evenements-grille article {
+    border-left: 5px solid #e89b32;
+}
+
+.evenements-grille p strong {
+    color: #123d70;
+}
+
+.page-principale {
+    min-height: 300px;
+}
+
+.parcours-liste {
+    margin-top: 20px;
+}
+
+.formation-carte {
+    display: inline-block;
+    width: 44%;
+    padding: 20px;
+    border-left: 5px solid #e89b32;
+    vertical-align: top;
+}
+
+.formation-carte h3 {
+    margin-top: 0;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #dfe7ee;
+}
+
+.formation-carte p strong,
+.formation-periode strong {
+    color: #123d70;
+}
+
+.formation-carte figure {
+    margin: 15px 0 0;
+    text-align: left;
+}
+
+.formation-carte figure img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+}
+
+.formation-logo-cadre {
+    width: 220px;
+    max-width: 100%;
+    height: 155px;
+    margin: 18px auto 0;
+    padding: 10px;
+    background: #082846;
+}
+
+.formation-logo-cadre img {
+    display: block;
+    max-width: 100%;
+    max-height: 135px;
+    margin: 0 auto;
+}
+
+.formation-annee {
+    background: #123d70;
+    color: #ffffff;
+    text-align: center;
+    padding: 12px 8px;
+    font-weight: bold;
+}
+
+.formation-contenu h3 {
+    margin-top: 0;
+}
+
+.formation-contenu figure {
+    max-width: 360px;
+    margin: 15px 0 0;
+    text-align: left;
+}
+
+.experience-video {
+    display: block;
+    width: 100%;
+    max-width: 850px;
+    height: auto;
+    margin: 16px auto;
+    background: #0c1525;
+}
+
+.experience-page {
+    max-width: 1100px;
+}
+
+.experience-intro {
+    margin: -5px 0 22px;
+    color: #536577;
+}
+
+.experience-list {
+    margin-top: 16px;
+}
+
+.experience-card {
+    margin: 0;
+    padding: 22px;
+    border: 1px solid #293b55;
+    border-left: 4px solid #4bd7e6;
+    background: #111c30;
+    color: #e8eef8;
+}
+
+.experience-card h3 {
+    margin: 12px 0 2px;
+    color: #ffffff;
+    font-size: 23px;
+}
+
+.experience-card h4 {
+    margin: 0 0 18px;
+    color: #c5d2e4;
+    font-size: 17px;
+}
+
+.experience-card p {
+    margin: 16px 0 0;
+    line-height: 1.75;
+}
+
+.experience-meta {
+    text-align: right;
+    color: #63dbea;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.experience-meta span {
+    margin-left: 12px;
+}
+
+.experience-gallery {
+    margin: 12px 0;
+}
+
+.experience-photo {
+    display: inline-block;
+    width: 180px;
+    height: 145px;
+    border: 1px solid #31425a;
+    background: #0c1525;
+    vertical-align: top;
+}
+
+@media (max-width: 700px) {
+    .grille,
+    .competences-grille,
+    .evenements-grille,
+    .parcours-liste {
+        width: 100%;
+    }
+
+    .accueil article,
+    .accueil aside,
+    .grille article,
+    .competences-grille article,
+    .evenements-grille article,
+    .formation-carte {
+        display: block;
+        width: auto;
+    }
+
+    nav ul {
+        padding: 8px 4px;
+    }
+
+    .experience-card {
+        padding: 16px;
+    }
+
+    .experience-gallery {
+        margin: 10px 0;
+    }
+
+    .experience-photo {
+        width: 140px;
+        height: 105px;
+    }
+
+}
